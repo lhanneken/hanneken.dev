@@ -1,0 +1,18 @@
+# Search engines and AI search crawlers are welcome.
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+# Crawlers that collect model training data, not search results, could be blocked here, for example:
+# User-agent: GPTBot
+# Disallow: /
+
+Sitemap: https://hanneken.dev/sitemap.xml
