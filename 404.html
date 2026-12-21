@@ -3,16 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Page not found | Lukas Hanneken</title>
+  <title>404: Wrong Platform | Lukas Hanneken</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
-  <main class="container legal">
-    <h1>Page not found</h1>
-    <p>This page does not exist. <a href="/">Go to the home page</a>.</p>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="brand" href="/" aria-label="Lukas Hanneken, home">LH.</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="error-title">
+      <div class="hero-text">
+        <h1 id="error-title">404: Wrong Platform</h1>
+        <p class="who"><strong>This train doesn't stop here.</strong></p>
+        <p class="lede">The page you're looking for has left the station, or never ran on this line. Please mind the gap and return to the <a href="/">main platform</a>.</p>
+      </div>
+      <picture class="portrait">
+        <source type="image/webp" srcset="/assets/img/vectron-480.webp 480w, /assets/img/vectron-800.webp 800w" sizes="(min-width: 800px) 360px, 45vw">
+        <img src="/assets/img/vectron-800.jpg" srcset="/assets/img/vectron-480.jpg 480w, /assets/img/vectron-800.jpg 800w" sizes="(min-width: 800px) 360px, 45vw" width="800" height="1000" alt="Lukas Hanneken smiling at the controls in the cab of a Vectron locomotive">
+      </picture>
+    </section>
   </main>
 </body>
 </html>
