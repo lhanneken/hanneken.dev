@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env
+
+# full-resolution original, only the resized copies in assets/img are published
+assets/hero.jpg
